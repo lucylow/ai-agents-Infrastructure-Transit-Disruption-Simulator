@@ -4,7 +4,7 @@
 
 <p align="center">
 
-    ![](https://github.com/lucylow/ai-agents-Infrastructure-Transit-Disruption-Simulator/blob/main/76.png?raw=true)
+![](https://github.com/lucylow/ai-agents-Infrastructure-Transit-Disruption-Simulator/blob/main/76.png?raw=true))
 
 **AI-POWERED TRANSPORTATION INFRASTRUCTURE INTELLIGENCE**
 
