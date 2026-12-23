@@ -4,6 +4,8 @@
 
 <p align="center">
 
+    ![](https://github.com/lucylow/ai-agents-Infrastructure-Transit-Disruption-Simulator/blob/main/76.png?raw=true)
+
 **AI-POWERED TRANSPORTATION INFRASTRUCTURE INTELLIGENCE**
 
 </p>
@@ -73,6 +75,8 @@ A single infrastructure failure can create:
 - Reduced transportation accessibility.
 
 Traditional transportation management systems frequently rely on fragmented information sources and manual coordination.
+
+![](https://github.com/lucylow/ai-agents-Infrastructure-Transit-Disruption-Simulator/blob/main/65.png?raw=true)
 
 **AI Agents — Infrastructure & Transit Disruption Simulator** explores a different approach.
 
@@ -199,6 +203,8 @@ Hypothetical scenarios can be tested without affecting real transportation infra
 The application should remain useful when external data providers or AI services are unavailable.
 
 ---
+
+![](https://github.com/lucylow/ai-agents-Infrastructure-Transit-Disruption-Simulator/blob/main/54.png?raw=true)
 
 # 3. Core System Capabilities
 
